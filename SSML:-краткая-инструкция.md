@@ -58,13 +58,14 @@ audio = model.apply_tts(ssml_text=ssml_sample,
 * `rate`- позволяет изменить скорость воспроизведения. Возможные значения: `x-slow`, `slow`, `medium`, `fast`, `x-fast`
 * `pitch` - позволяет повысить или понизить тон (высоту) речи. Возможные значения: `x-low`, `low`, `medium`, `high`, `x-high`
 
-Тэг prosody можно комбинировать с другими.
+Тэг prosody можно комбинировать с другими, а также rate и pitch можно комбинировать между собой.
 
 **Пример**
 ```
 <speak>
     Когда я просыпаюсь, <prosody rate="x-slow">я говорю довольно медленно</prosody>.
     Потом я начинаю говорить своим обычным голосом, <prosody pitch="x-high">а могу говорить тоном выше.</prosody>
+    <prosody pitch="x-high" rate="x-slow"> Могу говорить медленно высоким тоном.</prosody>
 </speak>
 ```
 
